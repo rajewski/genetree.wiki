@@ -1,4 +1,3 @@
-## Changing Options in the Script
 ### Queueing Options
 The first lines of the trinity.sh script contain several resource requests that are interpreted when you run the script on the slurm cluster. The bare bones of this script will work on the PBS queueing system, but you will need to change these resource request lines.
 
