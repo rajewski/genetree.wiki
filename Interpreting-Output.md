@@ -1,0 +1,3 @@
+If you run Trinity with the `--full_cleanup` option there will only be one output file named for your output directory text appended with Trinity.fasta.
+
+Within this multifasta file each transcript isoform will be listed as a different entry. These isoforms will be labeled with _i1, _i2, etc. All of the identifying information before the isoform number can generally be regarded as the gene identifier. 
