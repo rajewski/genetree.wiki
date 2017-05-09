@@ -11,7 +11,7 @@ This option should be set to 1 unless you plan to parallelize this with MPI. If 
 The amount of memory requested should be at least 10G for every cpu you request. If you job fails because of memory, you can increase this to about 20G for every core. When trinity calls butterfly, this is the mot memory intensive part of the job. To avoid memory related problems I have used the `--bflyCalculateCPU` flag in the trinity command so that butterfly will determine the maximum number of CPUs to use based on this amount of memory. This seems to prevent most of the job failures due to memory.
 
     #SBATCH --time=06:00:00
-This option can be left off and will default to 1 week, however, given the high amount of resources this job is requesting, leaving the time set to the default will delay when the queueing system starts you job. For a typical run to assemble ~33 million reads with 16 CPUs, it takes about 3 hours. I have built in some wiggle room in case we use more reads.
+This option can be left off and will default to 1 week, however, given the high amount of resources this job is requesting, leaving the time set to the default will delay when the queueing system starts you job. For a typical run to assemble ~66 million paired-end reads with 16 CPUs, it takes about 5 hours. I have built in some wiggle room in case we use more reads.
 
     #SBATCH --mail-user=araje002@ucr.edu
     #SBATCH --mail-type=ALL
