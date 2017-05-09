@@ -66,4 +66,12 @@ This command is accompanied by several flags. Several of these have been discuss
 
 `--left` and `--right` are followed by the names of the input files to be used for this assembly. As mentioned in the symlink creation section, if multiple pairs of input files are used, they should be listed in the same order after the `--left` and `--right` flags, respectively. As it is written this script is using 2 pairs of input files. If you are using fewer (or more) pairs, you should delete (or add) the corresponding symlinks above and also remove (or add) the symlink names after the `--left` and `--right` flags.
 
-`--trimmomatic` is used here to remove the low quality based from our reads. Trimmomatic has a number of other settings that can be tweaked, but here we are using the defaults. This option makes sure that only 
+`--trimmomatic` is used here to remove the low quality based from our reads. Trimmomatic has a number of other settings that can be tweaked, but here we are using the defaults. This option makes sure that only high quality base calls are used for the assembly.
+
+`--SS_lib_type`      RF
+
+`--CPU` 16 
+
+`--full_cleanup`
+
+`--output` /rhome/arajewski/shared/genetree/trinity_output_cestrumdiurnum
