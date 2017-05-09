@@ -16,3 +16,14 @@ This option can be left off and will default to 1 week, however, given the high 
     #SBATCH --mail-user=araje002@ucr.edu
     #SBATCH --mail-type=ALL
 Using these two options will send an email to notify you that the job has started, stopped, ended, or been cancelled. You will want to change the email address to your own.
+
+### Input File Options
+The first line of Unix commands in the script,
+
+    cd /rhome/arajewski/shared/genetree/analysis/
+moves into the working directory. This can realistically be any directory you want to work it, but I have chosen to keep all of the scripts in a folder called /analysis/. As jobs complete, a log file is also created in this directory, I get into the habit of moving the lob files into a directory called /analysis/history/ after the job is done. Although the script usually works fine, these log files can be very useful to track down a problem if something does go wrong.
+
+Because this directory is also the directory that is synced to github, I avoid putting the actual input/output data files in this directory. I have tried to call trinity and specify a filepath to an input fastq file in another folder but this caused an error that I couldn't trace down. To avoid this error and also keep my input files out of the analysis directory, the next 3-5 lines create a set of symbolic links (like shortcuts) to the input data files located elsewhere.
+
+The first line in this block,
+
