@@ -68,10 +68,10 @@ This command is accompanied by several flags. Several of these have been discuss
 
 `--trimmomatic` is used here to remove the low quality based from our reads. Trimmomatic has a number of other settings that can be tweaked, but here we are using the defaults. This option makes sure that only high quality base calls are used for the assembly.
 
-`--SS_lib_type`      RF
+`--SS_lib_type` is a slightly more complicated option that is only used if your RNA-seq library prep is strand specific. This option specifies which set of reads is the forward and which is the reverse. In the case of an NEB Ultra Strand Specific kit, `RF` is the correct input for this.
 
-`--CPU` 16 
+`--CPU` corresponds to the number of processors to use and this should match what was specified in the `#SBATCH --ntasks=16` at the beginning of the script.
 
-`--full_cleanup`
+`--full_cleanup` is used to to instruct Trinity to remove all of the intermediate output files that are created. With this option, trinity will only create a `Trinity.fasta` file of all of the transcripts.
 
-`--output` /rhome/arajewski/shared/genetree/trinity_output_cestrumdiurnum
+`--output` is used to specify the output directory for the files. The intermediate files will be created in this directory, but if the `--full_cleanup` option is used the directory will be appended to the `Trinity.fasta` output file. 
