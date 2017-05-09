@@ -1,5 +1,3 @@
-Welcome to the genetree wiki!
-
 ## Introduction
 At present this repository includes two scripts: trinity.sh is designed to assemble transcriptomes from PE RNA-seq reads, and trinotate.sh is designed to functionally annotate the assembled transcripts. Currently the trinotate script is still being workout and does not work.
 
